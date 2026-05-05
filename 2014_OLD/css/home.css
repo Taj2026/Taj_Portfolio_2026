@@ -1,0 +1,221 @@
+@charset "utf-8";
+/* CSS Document */
+
+/*---------------------------------------- HOME PAGE CSS DECLARTIONS -----------------------------------*/
+
+
+/*------------------------ HOVER ON HOME LINK --------------------------*/
+#menu .home {
+	background-position: left bottom;
+}
+
+/*------------------------ BANNER CSS DECLARTIONS --------------------------*/
+
+#banner{
+	height: 418px;
+	position: relative;
+	margin-top: 0px;
+	top: -2px;
+}
+
+#banner_text{
+	font-size: 14px;
+	line-height: 20px;
+	font-weight: 100;
+}
+
+/*-------------- NEW DESIGN --------------*/
+#new_design_left {
+	width:491px;
+	height:391px;
+	left: -65px;
+	padding-left: 67px;
+	padding-top: 221px;
+	background: url(../images/banners/bnr-new-design-left.png) no-repeat;
+	position: absolute;
+}
+
+#new_design_right {
+	width:540px;
+	height:391px;
+	left: 381px;
+	top: -19px;
+	position: absolute;
+}
+
+/*------------- SCIENCE 360 ------------*/
+#s360_left {
+	width:492px;
+	height:391px;
+	left: -70px;
+	padding-left: 72px;
+	padding-top: 222px;
+	background: url(../images/banners/bnr-s360-left.jpg) no-repeat;
+	position: absolute;
+}
+
+#s360_right {
+	width:637px;
+	height:391px;
+	left: 422px;
+	position: absolute;
+}
+
+/*------------- State ------------*/
+#state {
+	width:962px;
+	height:420px;
+	left: 1px;
+	position: absolute;
+}
+
+/*------------- CANDY BOUQUET ------------*/
+#candy_bouquet_left {
+	width:449px;
+	height:391px;
+	left: -70px;
+	padding-left: 71px;
+	padding-top: 231px;
+	background: url(../images/banners/bnr-candy-bouquet-left.jpg) no-repeat;
+	position: absolute;
+}
+
+#candy_bouquet_right {
+	width:667px;
+	height:391px;
+	left: 379px;
+	position: absolute;
+}
+
+/*------------------------ MIDDLE BAR CSS DECLARTIONS --------------------------*/
+#middle_bar{
+	width:960px;
+	height:28px;
+	left:1px;
+	background: url(../images/home/bg-middle-bar.jpg) no-repeat;
+	position: relative;
+}
+
+#title_welcome {
+	width:93px;
+	height:14px;
+	top: 6px;
+	left: 1px;
+	position: absolute;
+}
+
+#title_what_clients_are_saying {
+	width:198px;
+	height:13px;
+	top: 6px;
+	left: 351px;
+	position: absolute;
+}
+
+/*------------------------ LOWER QUADRANT CSS DECLARTIONS --------------------------*/
+
+#lower_quadrant {
+	width:960px;
+	height: 275px;
+	margin-top: 16px;
+	margin-left: 2px;
+	position: relative;
+}
+
+#lower_quadrant_left {
+	width:334x;
+	left: -1px;
+	position: absolute;
+}
+
+#lower_quadrant_center {
+	width:293px;
+	left: 352px;
+	position: absolute;
+}
+
+#lower_quadrant_right {
+	width:293px;
+	left: 666px;
+	position: absolute;
+}
+
+#title_welcome_to_the_studio{
+	padding-top: 16px; 
+	left:1px; 
+	position:relative;
+}
+
+#title_helpspot{
+	padding-top: 17px;
+	padding-left: 1px;
+}
+
+#image_Helpspot{
+	padding-left: 1px;
+}
+
+
+#title_thoughtfarmer{
+	padding-top: 17px;
+}
+
+#thought_farmer_image{
+	padding-left:0px;
+}
+
+#thumbnail_mike{
+	left: 1px;
+	padding-top: 5px;
+	margin-right: 15px;
+	position: relative;
+}
+body:first-of-type #thumbnail_mike {margin-right: 13px; padding-top:4px;}
+
+#lower_quadrant_left_text{
+	padding-top: 9px;
+	padding-left: 0px;
+	line-height: 19px;
+	font-weight: 100;
+	font-size: 13px;
+	color: #a3a3a3;
+}
+body:first-of-type #lower_quadrant_left_text {padding-top: 10px;}
+
+#lower_quadrant_center_text{
+	padding-top: 8px;
+	font-size: 13px;
+	line-height: 18px;
+	font-weight: 100;
+	color: #636363;
+}
+body:first-of-type #lower_quadrant_center_text { margin-left: 0px; padding-top: 8px;}
+
+#lower_quadrant_right_text{
+	padding-top: 9px;
+	font-size: 13px;
+	line-height: 17px;
+	font-weight: 100;
+	color: #636363;
+}
+body:first-of-type #lower_quadrant_right_text { left: 1px;}
+
+#lq_center_company{
+	padding-top: 1px;
+	color: #7d7d7d;
+}
+body:first-of-type #lq_center_company { padding-top: 1px;}
+
+#lq_right_company{
+	top: 1px; 
+	position:relative;
+	color: #7d7d7d;
+}
+
+#lq_right_name{
+
+}
+
+#footer_padding{
+	padding-bottom: 33px;
+}

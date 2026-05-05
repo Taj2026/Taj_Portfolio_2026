@@ -1,0 +1,67 @@
+@charset "utf-8";
+/* CSS Document */
+
+/*------------------------ HEADER MENU CSS DECLARTIONS --------------------------*/
+
+#menu {
+	list-style: none;
+	width: 360px;
+	top: 25px;
+	height: 26px;
+	float:left;
+	position:relative;
+	z-index:1;
+}
+
+#menu a {
+	display: block;
+	text-indent: -900%;
+	position: absolute;
+	outline: none;
+	border-bottom: none;
+}
+
+#menu a:hover {
+	background-position: left bottom;
+	border-bottom: none;
+}
+
+#menu a:hover span{
+	display: block;
+	border-bottom: none;
+}
+
+#menu .home {
+	width: 46px;
+	height: 13px;
+	background: url(../images/nav_home.png) no-repeat;
+	left: 0px;
+	top: 0px;
+}
+
+#menu .portfolio {
+	width: 95px;
+	height: 13px;
+	background: url(../images/nav_portfolio.png) no-repeat;
+	left: 78px;
+	top: 0px;
+}
+
+/* .clients {
+	width: 70px;
+	height: 13px;
+	background: url(../images/nav_clients.png) no-repeat;
+	left: 200px;
+	top: 0px;
+}
+*/
+
+
+#menu .resume {
+	width: 70px;
+	height: 13px;
+	background: url(../images/nav_resume.png) no-repeat;
+	left: 200px;
+	top: 0px;
+}
+

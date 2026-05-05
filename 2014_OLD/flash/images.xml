@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<gallery>
+   <album title="Taj Palchaudhuri Web Work" description="Images of My Web Work" lgpath="gallery/album1/lg/" tnpath="gallery/album1/tn/">
+   	  <img src="Adobe_Solutions.jpg" link="../images/Z_large_work/Adobe_Solutions.jpg" />
+	  <img src="Adobe_Edu.jpg" link="../images/Z_large_work/Adobe_Edu.jpg" />
+	  <img src="Adobe_Ipad.jpg" link="../images/Z_large_work/Adobe_Ipad.jpg" />
+      <img src="Yahoo_CGuide.jpg" link="../images/Z_large_work/CGuide_08.jpg" />
+	  <img src="Yahoo_Global.jpg" link="../images/Z_large_work/CGuide_Global.jpg" />
+	  <img src="Yahoo_Iphone.jpg" link="../images/Z_large_work/Personals_Iphone.jpg" />
+	  <img src="Yahoo_Realestate01.jpg" link="../images/Z_large_work/RealEstate_01.jpg" />
+	  <img src="Yahoo_Realestate02.jpg" link="../images/Z_large_work/RealEstate_02.jpg" />
+	  <img src="Yahoo_Shopping.jpg" link="../images/Z_large_work/Shopping_Heros.jpg" />
+	  <img src="Worldzoo_Bin38.jpg" link="../images/Z_large_work/Bin38.jpg" />
+	  <img src="Fine_BPR.jpg" link="../images/Z_large_work/BPR.jpg" />
+	  <img src="BlueCoast_Leapfrog.jpg" link="../images/Z_large_work/Leapfrog.jpg" />
+	  <img src="Worldzoo_TAProduce.jpg" link="../images/Z_large_work/TAProduce.jpg" />
+	  <img src="Fine_Roberthidey.jpg" link="../images/Z_large_work/RHidey.jpg" />
+	  <img src="Fine_Kapalua.jpg" link="../images/Z_large_work/Kapalua.jpg"/>
+	  <img src="Fine_JDV.jpg" link="../images/Z_large_work/JDV.jpg" />
+	  <img src="Fine_Dealnews.jpg" link="../images/Z_large_work/Dealnews.jpg" />
+	  <img src="Fine_Progress.jpg" link="../images/Z_large_work/Progress.jpg" />
+	  <img src="Matrix_Leggmason.jpg" link="../images/Z_large_work/LeggMason.jpg"/>
+	  <img src="Matrix_ACT.jpg" link="../images/Z_large_work/ACT.jpg" />
+	  <img src="Fine_T3Ci.jpg" link="../images/Z_large_work/T3Ci.jpg" />
+	  <img src="Luckaroo_ads.jpg" link="../images/Z_large_work/Luckaroo.jpg"/>
+	  <img src="Matrix_wfdsa.jpg" link="../images/Z_large_work/WFDSA.jpg"/>
+	  <img src="Fine_Twomey.jpg" link="../images/Z_large_work/Twomey.jpg" />
+   </album>
+</gallery>
